@@ -1,0 +1,6 @@
+{
+  "name": "SHIV KUMAR SINGH – DAILY THOUGHTS & GREETINGS",
+  "description": "Premium daily thoughts, good morning & good night greetings website with admin dashboard, secure authentication, poster generator, and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
